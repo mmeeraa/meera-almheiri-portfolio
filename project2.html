@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+
+    <!-- background -->
+    <img src="desktop-bg2.png" class="bg" alt="Portfolio background">
+
+    <a href="index.html" onclick="folder2(event, 'index.html')">
+      <img src="back-btn.png" class="back-btn" alt="Back">
+    </a>
+
+    <!-- intro text -->
+    <div class="intro">
+      <h1 class="projecttwo">Home is Where You Are</h1>
+      <h2 class="projecttwo-sub">A Comic Strip Project</h2>
+
+      <p class="description">For this group project, we created an interactive comic about an Emirati boy moving from the desert to the city and leaving his camel behind. I illustrated panels 1, 2, and 3, which introduce the quiet desert setting, his bond with the camel, and the emotional beginning of his journey. As the story moves into the city, he struggles with a feeling of emptiness even though he is technically “home.” Through the comic’s interactive format, his journey becomes a reflection on belonging, memory, and the idea that home is not just the place we live, but the presence that makes us feel complete.</p>
+
+      <div class="line"></div>
+
+      <a href="https://rawan-alali.github.io/comic-1/" target="_blank">
+        <img src="view-btn.png" class="view-btn">
+      </a>
+
+    </div>
+
+        <div class="slideshow-container">
+
+      <div class="mySlides fade">
+        <img src="comic1.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="comic2.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="comic3.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="comic4.png">
+      </div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+
+    </div>  
+
+    <!-- folder tabs -->
+    <a href="project1.html" onclick="folder1(event, 'project1.html')">
+      <img src="tab1.png" class="element desktop-element tab1" alt="Project 1 tab">
+    </a>
+
+    <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
+      <img src="tab2.png" class="element desktop-element tab2" alt="Project 2 tab">
+    </a>
+
+    <a href="project3.html" onclick="folder1(event, 'project3.html')">
+      <img src="tab3.png" class="element desktop-element tab3" alt="Project 3 tab">
+    </a>
+
+    <a href="project4.html" onclick="folder1(event, 'project4.html')">
+      <img src="tab4.png" class="element desktop-element tab4" alt="Project 4 tab">
+    </a>
+
+  </div>
+
+  <audio id="folderSound1" src="folder1.mp3"></audio>
+  <audio id="folderSound2" src="folder2.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+
+    <!-- background -->
+    <img src="desktop-bg2.png" class="bg" alt="Portfolio background">
+    
+    <a href="index.html" onclick="folder2(event, 'index.html')">
+      <img src="back-btn.png" class="back-btn" alt="Back">
+    </a>
+
+    <!-- intro text -->
+    <div class="intro">
+      <h1 class="projectone">MailTalk</h1>
+      <h2 class="projectone-sub">An Individual Project</h2>
+
+      <div class="description-box">
+        <p class="description">
+          MailTalk began as a group video about the awkwardness and struggle of small talk in university. Using that story as inspiration, I individually created a website that gives students simple communication advice, including how to start conversations, reply naturally, and keep interactions going. The mail theme connects to communication through envelopes, mailboxes, typewriters, and postcards.
+        </p>
+
+        <img src="envelope.png" class="envelope" onclick="envelope()">
+      </div>
+
+      <div class="line"></div>
+      <br><br>
+      <a href="https://mmeeraa.github.io/project1-meeraAlmheiri/" target="_blank">
+        <img src="view-btn.png" class="view-btn">
+      </a>
+
+    </div>
+
+    <div class="slideshow-container">
+
+      <div class="mySlides fade">
+        <img src="mailtalk1.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="mailtalk2.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="mailtalk3.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="mailtalk4.png">
+      </div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+
+    </div>  
+
+    <!-- folder tabs -->
+    <a href="project1.html" onclick="folder1(event, 'project1.html')">
+      <img src="tab1.png" class="element desktop-element tab1" alt="Project 1 tab">
+    </a>
+
+    <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
+      <img src="tab2.png" class="element desktop-element tab2" alt="Project 2 tab">
+    </a>
+
+    <a href="project3.html" onclick="folder1(event, 'project3.html')">
+      <img src="tab3.png" class="element desktop-element tab3" alt="Project 3 tab">
+    </a>
+
+    <a href="project4.html" onclick="folder1(event, 'project4.html')">
+      <img src="tab4.png" class="element desktop-element tab4" alt="Project 4 tab">
+    </a>
+
+  </div>
+
+  <audio id="envelopeSound" src="envelope.mp3"></audio>
+  <audio id="folderSound1" src="folder1.mp3"></audio>
+  <audio id="folderSound2" src="folder2.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

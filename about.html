@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+
+    <!-- background -->
+    <img src="desktop-bg2.png" class="bg" alt="Portfolio background">
+
+    <a href="index.html" onclick="folder2(event, 'index.html')">
+      <img src="back-btn.png" class="back-btn" alt="Back">
+    </a>
+
+    <!-- intro text -->
+    <div class="intro">
+      <h1 class="aboutme">About Me</h1>
+
+      <p class="description">
+        My name is Meera Almheiri, and I’m a sophomore at NYU Abu Dhabi, majoring in Business, Organizations, and Society with a minor in Interactive Media. I’m interested in the creative side of business, design, storytelling, and how digital experiences can make ideas feel more personal, playful, and meaningful. This portfolio brings together my experiments with web, sound, video, and interaction.
+      </p>
+
+      <div class="line"></div>
+
+      <h2 class="contact">Contact</h2>
+
+      <p class="description" style="margin-top: 1vw;">
+        💌 msmheiri7@gmail.com | Abu Dhabi, UAE
+      </p>
+
+    </div>
+
+    <img src="me.jpg" class="me">
+
+    <!-- folder tabs -->
+    <a href="project1.html" onclick="folder1(event, 'project1.html')">
+      <img src="tab1.png" class="element desktop-element tab1" alt="Project 1 tab">
+    </a>
+
+    <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
+      <img src="tab2.png" class="element desktop-element tab2" alt="Project 2 tab">
+    </a>
+
+    <a href="project3.html" onclick="folder1(event, 'project3.html')">
+      <img src="tab3.png" class="element desktop-element tab3" alt="Project 3 tab">
+    </a>
+
+    <a href="project4.html" onclick="folder1(event, 'project4.html')">
+      <img src="tab4.png" class="element desktop-element tab4" alt="Project 4 tab">
+    </a>
+
+  </div>
+
+  <audio id="folderSound1" src="folder1.mp3"></audio>
+  <audio id="folderSound2" src="folder2.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

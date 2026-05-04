@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+
+    <!-- background -->
+    <img src="desktop-bg2.png" class="bg" alt="Portfolio background">
+
+    <a href="index.html" onclick="folder2(event, 'index.html')">
+      <img src="back-btn.png" class="back-btn" alt="Back">
+    </a>
+
+    <!-- intro text -->
+    <div class="intro">
+      <h1 class="projectthree">mEOWissing</h1>
+      <h2 class="projectthree-sub">A Sound Project</h2>
+
+      <p class="description">
+        This group project follows a lost cat trying to find its way back home by climbing the fire escape stairs of his apartment building and peeking into different windows. Each apartment reveals a different world through sound, from the loud, chaotic energy of the rockstar’s apartment, which I created, to the softer rhythms of an elderly couple’s home, and finally the familiar sounds of the owner. The project uses sound as a map, turning it into the cat’s way of finding home.
+      </p>
+
+      <div class="line"></div>
+
+      <a href="https://rabeea-ahmed.github.io/mEOWssing/" target="_blank">
+        <img src="view-btn.png" class="view-btn">
+      </a>  
+    </div>
+
+    <img src="cat.png" class="cat" onclick="meow()">
+
+    <div class="slideshow-container">
+
+      <div class="mySlides fade">
+        <img src="sound1.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="sound2.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="sound3.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="sound4.png">
+      </div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+
+    </div>  
+
+    <!-- folder tabs -->
+    <a href="project1.html" onclick="folder1(event, 'project1.html')">
+      <img src="tab1.png" class="element desktop-element tab1" alt="Project 1 tab">
+    </a>
+
+    <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
+      <img src="tab2.png" class="element desktop-element tab2" alt="Project 2 tab">
+    </a>
+
+    <a href="project3.html" onclick="folder1(event, 'project3.html')">
+      <img src="tab3.png" class="element desktop-element tab3" alt="Project 3 tab">
+    </a>
+
+    <a href="project4.html" onclick="folder1(event, 'project4.html')">
+      <img src="tab4.png" class="element desktop-element tab4" alt="Project 4 tab">
+    </a>
+
+  </div>
+
+  <audio id="meowSound" src="meow.mp3"></audio>
+  <audio id="folderSound1" src="folder1.mp3"></audio>
+  <audio id="folderSound2" src="folder2.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

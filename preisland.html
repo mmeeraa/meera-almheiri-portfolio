@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading Screen...</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="scene">
+
+    <!-- background -->
+    <img src="desktop-bg3.png" class="bg" alt="Portfolio background">
+
+    <div class="loading-box">
+      <h1>Desert to City: Loading...</h1>
+      <h1>🏜️ -------------- 🏙️ </h1>
+
+      <input type="range" min="0" max="100" value="0" id="slider">
+
+      <a href="project2.html" id="arrived-btn" onclick="car(event)">
+        <img src="arrived-btn.png" alt="Arrived">
+      </a>
+    </div>
+
+  </div>
+
+<audio id="carSound" src="car.mp3"></audio>
+
+<script>
+  const slider = document.getElementById("slider");
+  const arrivedBtn = document.getElementById("arrived-btn");
+  const carSound = document.getElementById("carSound");
+
+  slider.addEventListener("input", function () {
+    if (slider.value == 100) {
+      arrivedBtn.style.display = "block";
+    } else {
+      arrivedBtn.style.display = "none";
+    }
+  });
+
+  function car(event) {
+    event.preventDefault();
+
+    carSound.currentTime = 0;
+    carSound.play();
+
+    setTimeout(function () {
+      window.location.href = "project2.html";
+    }, 1350);
+  }
+</script>
+
+</body>
+</html>

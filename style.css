@@ -1,0 +1,647 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: #fdf0e0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scene {
+  position: relative;
+
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+
+  overflow: hidden;
+}
+
+.bg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.intro {
+  position: absolute;
+  top: 25%;
+  left: 7%;
+  z-index: 10;
+  color: #2b2723;
+}
+
+.welcome {
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 6vw;
+  line-height: 1;
+  font-weight: normal;
+}
+
+.aboutme {
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 4.5vw;
+  line-height: 1;
+  font-weight: normal;
+}
+
+.contact {
+  top: 2%;
+  font-family: "DM Serif Display", serif;
+  font-size: 2vw;
+  line-height: 1;
+  font-weight: normal;
+}
+
+.projectone {
+  font-size: 5vw;
+  font-family: "DM Serif Display", serif;
+  font-weight: normal;
+  margin: 0;
+}
+
+.projectone-sub {
+  font-family: "Urbanist", sans-serif;
+  font-size: 2vw;
+  font-weight: normal;
+  margin: 0;
+}
+
+.projecttwo {
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 3.2vw;
+  line-height: 1;
+  font-weight: normal;
+}
+
+.projecttwo-sub {
+  margin: 0;
+  font-family: "Urbanist", sans-serif;
+  font-size: 2vw;
+  font-weight: normal;
+}
+
+.projectthree {
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 5vw;
+  line-height: 1;
+  font-weight: normal;
+}
+
+.projectthree-sub {
+  margin: 0;
+  font-family: "Urbanist", sans-serif;
+  font-size: 2.5vw;
+  font-weight: normal;
+}
+
+.projectfour {
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 2.7vw;
+  line-height: 1;
+  font-weight: normal;
+}
+
+.projectfour-sub {
+  margin: 0;
+  font-family: "Urbanist", sans-serif;
+  font-size: 2vw;
+  font-weight: normal;
+}
+
+.description {
+  margin: 24px 0 0;
+  max-width: 30vw;
+
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.25vw;
+  line-height: 1.35;
+  color: #2b2723;
+}
+
+.description-box {
+  position: relative;
+  width: 30vw;
+  margin-top: 24px;
+}
+
+.description-box .description {
+  margin-top: 0;
+  max-width: 100%;
+}
+
+.envelope {
+  position: absolute;
+  top: -10%;
+  left: -4%;
+  width: 102%;
+  cursor: pointer;
+}
+
+.envelope:hover {
+  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 6px #9ac0c5);
+}
+
+.line {
+  width: 20vw;
+  height: 2px;
+  background-color: #2b2723;
+  margin-top: 24px;
+}
+
+.about-btn {
+  width: 30%;
+  margin-top: 30px;
+  cursor: pointer;
+  transition: filter 0.25s ease;
+}
+
+.about-btn:hover {
+  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 6px #b96651);
+}
+
+.me {
+  position: absolute;
+  top: 23%;
+  right: 7%;
+  width: 38%;
+  z-index: 20;
+
+  border-radius: 22px;
+  border: 2px solid #2b2723;
+
+  filter: drop-shadow(0 12px 25px rgba(0, 0, 0, 0.18))
+          drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 8px #ed9d48);
+}
+
+.back-btn {
+  position: absolute;
+  top: 15%;
+  left: 3%;
+  width: 5%;
+  z-index: 20;
+  cursor: pointer;
+  transition: filter 0.25s ease;
+}
+
+.back-btn:hover {
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 5px #b96651);
+}
+
+.element {
+  position: absolute;
+  z-index: 5;
+  cursor: pointer;
+  transition: filter 0.25s ease;
+}
+
+.element:hover {
+  filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 8px #feac54);
+}
+
+.tab1 {
+  top: 3.25%;
+  left: 32.35%;
+  width: 14.25%;
+}
+
+.tab2 {
+  top: 3.3%;
+  left: 46.4%;
+  width: 15.75%;
+}
+
+.tab3 {
+  top: 3.25%;
+  left: 62.5%;
+  width: 16.45%;
+}
+
+.tab4 {
+  top: 3.2%;
+  left: 79.3%;
+  width: 16%;
+}
+
+.tab1:hover {
+  filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.8))
+          drop-shadow(0 0 6px #dc846a);
+}
+
+.tab2:hover {
+  filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.8))
+          drop-shadow(0 0 6px #709947);
+}
+
+.tab3:hover {
+  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.8))
+          drop-shadow(0 0 6px #dcb73c);
+}
+
+.tab4:hover {
+  filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.8))
+          drop-shadow(0 0 6px #7aadcd);
+}
+
+.house {
+  top: 45%;
+  left: 57.8%;
+  width: 7.2%;
+}
+
+.island {
+  top: 40.3%;
+  left: 68%;
+  width: 24.5%;
+}
+
+.building {
+  top: 61.3%;
+  left: 58.5%;
+  width: 9.2%;
+}
+
+.desk {
+  top: 69%;
+  left: 74.1%;
+  width: 15.9%;
+}
+
+.view-btn {
+  width: 30%;
+  margin-top: 30px;
+  cursor: pointer;
+  transition: filter 0.25s ease;
+}
+
+.view-btn:hover {
+  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 6px #b96651);
+}
+
+.loading-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 20;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #2b2723;
+}
+
+.loading-box h1 {
+  font-family: "DM Serif Display", serif;
+  font-size: 45px;
+  font-weight: normal;
+  margin-bottom: 35px;
+}
+
+#slider {
+  display: block;
+  width: 300px;
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+#arrived-btn {
+  display: none;
+  margin: 30px auto 0;
+  width: fit-content;
+}
+
+#arrived-btn img {
+  width: 140px;
+  cursor: pointer;
+  transition: filter 0.25s ease;
+}
+
+#arrived-btn img:hover {
+  filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 8px #ed9d48);
+}
+
+.slideshow-container {
+  position: absolute;
+  top: 33%;
+  right: 5%;
+  width: 50%;
+  z-index: 20;
+}
+
+.mySlides {
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.mySlides img {
+  width: 88%;
+  margin: 0 auto;
+  border-radius: 22px;
+  display: block;
+  border: 1.7px solid #2b2723;
+
+  filter: drop-shadow(0 12px 25px rgba(0, 0, 0, 0.18))
+          drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 8px #ed9d48);
+
+  transition: filter 0.25s ease;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 45%;
+  color: #2b2723;
+  font-weight: bold;
+  font-size: 1.5vw;
+  transition: 0.3s ease;
+}
+
+.next {
+  right: 0;
+}
+
+.prev {
+  left: 0;
+}
+
+.prev:hover, .next:hover {
+  color: #b96d58;
+  filter: drop-shadow(0 0 8px rgba(255, 245, 220, 0.9));
+}
+
+.dots {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.dot {
+  cursor: pointer;
+  height: 11px;
+  width: 11px;
+  margin: 0 3px;
+  background-color: #d8c2a8;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s ease, filter 0.3s ease;
+}
+
+.active, .dot:hover {
+  background-color: #b96d58;
+  filter: drop-shadow(0 0 6px rgba(238, 190, 130, 0.9));
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.1s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+.cat {
+  position: absolute;
+  bottom: 1%;
+  left: 40%;
+  width: 7%;
+  transform: translateX(-50%);
+  z-index: 30;
+  cursor: pointer;
+  transition: filter 0.25s ease;
+}
+
+.cat:hover {
+  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.772))
+          drop-shadow(0 0 4px #ed9d48);
+}
+
+.mobile-project-buttons {
+  display: none;
+}
+
+/* MOBILE VERSION */
+@media (max-width: 768px) {
+
+  html, body {
+    overflow: hidden;
+  }
+
+  body {
+    background-color: #fdf0e0;
+  }
+
+  .scene {
+    width: 100vw;
+    height: 100vh;
+    aspect-ratio: auto;
+  }
+
+  .bg {
+    content: url("mobile-bg2.png");
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .mobile-index .bg {
+    content: url("mobile-bg.png");
+  }
+
+  .desktop-element {
+    display: none;
+  }
+
+  .intro {
+    top: 14%;
+    left: 13%;
+  }
+
+  .intro h1 {
+    font-size: 48px;
+  }
+
+  .description {
+    max-width: 340px;
+    font-size: 13px;
+    margin-top: 20px;
+  }
+
+  .line {
+    width: 160px;
+    margin-top: 22px;
+  }
+
+  .about-btn {
+    width: 120px;
+    margin-top: 20px;
+  }
+
+  .back-btn {
+    top: 10%;
+    left: auto;
+    right: 82%;
+    width: 45px;
+  }
+
+  .mobile-project-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 18px;
+  align-items: center;
+  }
+
+  .mobile-project-buttons img {
+    width: 55px;
+    cursor: pointer;
+    transition: filter 0.25s ease;
+  }
+
+  .mobile-project-buttons img:hover {
+    filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+            drop-shadow(0 0 8px #ed9d48);
+  }
+
+  .loading-box h1 {
+    font-size: 32px;
+  }
+
+  #slider {
+    width: 230px;
+  }
+
+  .slideshow-container {
+    top: 65%;
+    left: 50%;
+    right: auto;
+    width: 82%;
+    transform: translateX(-50%);
+  }
+
+  .prev, .next {
+    font-size: 20px;
+    padding: 10px;
+  }
+
+  .dot {
+    height: 9px;
+    width: 9px;
+  }
+
+  .me {
+    top: 55%;
+    left: 50%;
+    right: auto;
+    width: 60%;
+    justify-content: center;
+    transform: translateX(-50%);
+  }
+
+  .cat {
+    position: absolute;
+    bottom: 1.7%;
+    left: 25%;
+    width: 10%;
+    transform: translateX(-50%);
+    z-index: 30;
+    cursor: pointer;
+    transition: filter 0.25s ease;
+  }
+
+  .view-btn {
+    width: 40%;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: filter 0.25s ease;
+  }
+
+  .view-btn:hover {
+    filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.772))
+            drop-shadow(0 0 6px #b96651);
+  }
+
+  .projectone {
+    font-size: 60px;
+  }
+
+  .projectone-sub {
+    font-size: 18px;
+  }
+
+  .intro .aboutme {
+    font-size: 40px;
+  }
+
+  .intro .contact {
+    font-size: 20px;
+  }
+
+  .intro .projecttwo {
+    font-size: 34px;
+  }
+
+  .intro .projecttwo-sub {
+    font-size: 18px;
+  }
+
+  .intro .projectthree {
+  font-size: 52px;
+  }
+
+  .intro .projectthree-sub {
+    font-size: 20px;
+  }
+
+  .intro .projectfour {
+  font-size: 28px;
+  }
+
+  .intro .projectfour-sub {
+    font-size: 18px;
+  }
+
+  .description-box {
+    width: 75vw;
+    margin-top: 18px;
+  }
+
+  .description-box .description {
+    width: 100%;
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.35;
+    margin-top: 0;
+  }
+
+  .envelope {
+    width: 100%;
+    top: 0;
+    left: 0;
+  }
+
+}

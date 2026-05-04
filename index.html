@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meera's Folders</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="mobile-index">
+
+  <div class="scene">
+
+    <!-- background -->
+    <img src="desktop-bg.png" class="bg" alt="Portfolio background">
+
+    <!-- intro text -->
+    <div class="intro">
+      <h1 class="welcome">Hi,<br>I'm Meera.</h1>
+
+      <p class="description">
+        Welcome to my portfolio of projects created for my Communications Lab class, exploring storytelling, design, sound, video, and interaction.
+      </p>
+
+      <div class="line"></div>
+
+      <a href="about.html">
+        <img src="about-btn.png" class="about-btn" alt="About Me">
+      </a>
+
+      <div class="mobile-project-buttons">
+        <a href="project1.html">
+          <img src="p1.png" alt="Project 1">
+        </a>
+
+        <a href="preisland.html">
+          <img src="p2.png" alt="Project 2">
+        </a>
+
+        <a href="project3.html">
+          <img src="p3.png" alt="Project 3">
+        </a>
+
+        <a href="project4.html">
+          <img src="p4.png" alt="Project 4">
+        </a>
+      </div>
+
+    </div>
+
+    <!-- folder tabs -->
+    <a href="project1.html" onclick="folder1(event, 'project1.html')">
+      <img src="tab1.png" class="element desktop-element tab1" alt="Project 1 tab">
+    </a>
+
+    <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
+      <img src="tab2.png" class="element desktop-element tab2" alt="Project 2 tab">
+    </a>
+
+    <a href="project3.html" onclick="folder1(event, 'project3.html')">
+      <img src="tab3.png" class="element desktop-element tab3" alt="Project 3 tab">
+    </a>
+
+    <a href="project4.html" onclick="folder1(event, 'project4.html')">
+      <img src="tab4.png" class="element desktop-element tab4" alt="Project 4 tab">
+    </a>
+
+    <!-- island elements -->
+    <a href="project1.html" onclick="teleport(event, 'project1.html')">
+      <img src="house.png" class="element desktop-element house" alt="MailTalk project">
+    </a>
+
+    <a href="preisland.html" onclick="teleport(event, 'preisland.html')">
+      <img src="island.png" class="element desktop-element island" alt="Desert to City project">
+    </a>
+
+    <a href="project3.html" onclick="teleport(event, 'project3.html')">
+      <img src="building.png" class="element desktop-element building" alt="Lost Cat project">
+    </a>
+
+    <a href="project4.html" onclick="teleport(event, 'project4.html')">
+      <img src="desk.png" class="element desktop-element desk" alt="Procrastination project">
+    </a>
+
+  </div>
+
+  <audio id="teleportSound" src="teleport.mp3"></audio>
+  <audio id="folderSound1" src="folder1.mp3"></audio>
+  <audio id="folderSound2" src="folder2.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

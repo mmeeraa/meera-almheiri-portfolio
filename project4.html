@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+
+    <!-- background -->
+    <img src="desktop-bg2.png" class="bg" alt="Portfolio background">
+
+    <a href="index.html" onclick="folder2(event, 'index.html')">
+      <img src="back-btn.png" class="back-btn" alt="Back">
+    </a>
+
+    <!-- intro text -->
+    <div class="intro">
+      <h1 class="projectfour">How to (NOT) Procrastinate<br>ft. Your Worst Enemy: You</h1>
+      <h2 class="projectfour-sub">A Video Project</h2>
+
+      <p class="description">
+        This group project turns procrastination into a funny battle between a student and her worst enemy: herself. I worked as the actor, storywriter, and director, shaping a story where the character realizes an assignment is due today, only to be interrupted by her procrastinating self/distracting thoughts. Through interactive choices like selecting distractions, helping her refocus, and speeding things up, the user becomes part of the chaos while also learning practical tips for overcoming procrastination.
+      </p>
+
+      <div class="line"></div>
+
+      <a href="https://rbashokov.github.io/comm-lab-project4/" target="_blank">
+        <img src="view-btn.png" class="view-btn">
+      </a>
+    </div>
+
+    <div class="slideshow-container">
+
+      <div class="mySlides fade">
+        <img src="video1.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="video2.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="video3.png">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="video4.png">
+      </div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+
+    </div>  
+
+    <!-- folder tabs -->
+    <a href="project1.html" onclick="folder1(event, 'project1.html')">
+      <img src="tab1.png" class="element desktop-element tab1" alt="Project 1 tab">
+    </a>
+
+    <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
+      <img src="tab2.png" class="element desktop-element tab2" alt="Project 2 tab">
+    </a>
+
+    <a href="project3.html" onclick="folder1(event, 'project3.html')">
+      <img src="tab3.png" class="element desktop-element tab3" alt="Project 3 tab">
+    </a>
+
+    <a href="project4.html" onclick="folder1(event, 'project4.html')">
+      <img src="tab4.png" class="element desktop-element tab4" alt="Project 4 tab">
+    </a>
+
+  </div>
+
+  <audio id="folderSound1" src="folder1.mp3"></audio>
+  <audio id="folderSound2" src="folder2.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
