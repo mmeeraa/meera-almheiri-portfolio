@@ -339,7 +339,7 @@ body {
 
 #arrived-btn img:hover {
   filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
-          drop-shadow(0 0 8px #ed9d48);
+          drop-shadow(0 0 8px #b96651);
 }
 
 .slideshow-container {
@@ -522,9 +522,24 @@ body {
     transition: filter 0.25s ease;
   }
 
-  .mobile-project-buttons img:hover {
+  .p1:hover {
     filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
-            drop-shadow(0 0 8px #ed9d48);
+            drop-shadow(0 0 8px #dc846a);
+  }
+
+  .p2:hover {
+    filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+            drop-shadow(0 0 8px #709947);
+  }
+
+  .p3:hover {
+    filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+            drop-shadow(0 0 8px #dcb73c);
+  }
+
+  .p4:hover {
+    filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
+            drop-shadow(0 0 8px #7aadcd);
   }
 
   .loading-box h1 {
