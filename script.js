@@ -1,3 +1,4 @@
+// carousel code from w3schools
 let slideIndex = 1;
   showSlides(slideIndex);
 
@@ -34,6 +35,7 @@ function showSlides(n) {
     dots[slideIndex - 1].className += " active";
 }
 
+// when folder tab is clicked, it plays the sound for 310ms before going to the page
 function folder1(event, page) {
     event.preventDefault();
 
@@ -47,6 +49,8 @@ function folder1(event, page) {
     }, 310);
 }
 
+
+// when back button is clicked, it plays the sound for 300 before going to the page
 function folder2(event, page) {
   event.preventDefault();
 
@@ -60,6 +64,8 @@ function folder2(event, page) {
   }, 300);
 }
 
+
+// when world element is clicked, it plays the sound for 400ms before going to the page
 function teleport(event, page) {
   event.preventDefault();
 
@@ -73,6 +79,8 @@ function teleport(event, page) {
   }, 400);
 }
 
+
+// when cat is clicked, it plays the meow sound
 function meow() {
   const sound = document.getElementById("meowSound");
 
@@ -80,6 +88,8 @@ function meow() {
   sound.play();
 }
 
+
+// when envelope is clicked, it plays the sound, then disappears (display=none)
 function envelope() {
   const sound = document.getElementById("envelopeSound");
   sound.currentTime = 0;

@@ -8,14 +8,14 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="mobile-index">
+<body class="mobile-index"> <!-- this makes sure i can apply mobile only css adjustments -->
 
   <div class="scene">
 
     <!-- background -->
     <img src="desktop-bg.png" class="bg" alt="Portfolio background">
 
-    <!-- intro text -->
+    <!-- intro/welcome text -->
     <div class="intro">
       <h1 class="welcome">Hi,<br>I'm Meera.</h1>
 
@@ -25,25 +25,27 @@
 
       <div class="line"></div>
 
+      <!-- about me -->
       <a href="about.html">
-        <img src="about-btn.png" class="about-btn" alt="About Me">
+        <img src="about-btn.png" class="about-btn">
       </a>
 
+      <!-- folder looking buttons FOR MOBILE -->
       <div class="mobile-project-buttons">
-        <a href="project1.html">
-          <img src="p1.png" class="p1" alt="Project 1">
+        <a href="project1.html" onclick="folder1(event, 'project1.html')">
+          <img src="p1.png" class="p1">
         </a>
 
-        <a href="preisland.html">
-          <img src="p2.png" class="p2" alt="Project 2">
+        <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
+          <img src="p2.png" class="p2">
         </a>
 
-        <a href="project3.html">
-          <img src="p3.png" class="p3" alt="Project 3">
+        <a href="project3.html" onclick="folder1(event, 'project3.html')">
+          <img src="p3.png" class="p3">
         </a>
 
-        <a href="project4.html">
-          <img src="p4.png" class="p4" alt="Project 4">
+        <a href="project4.html" onclick="folder1(event, 'project4.html')">
+          <img src="p4.png" class="p4">
         </a>
       </div>
 
@@ -51,36 +53,36 @@
 
     <!-- folder tabs -->
     <a href="project1.html" onclick="folder1(event, 'project1.html')">
-      <img src="tab1.png" class="element desktop-element tab1" alt="Project 1 tab">
+      <img src="tab1.png" class="element desktop-element tab1"> <!-- added desktop-element so it only appears on desktop -->
     </a>
 
     <a href="preisland.html" onclick="folder1(event, 'preisland.html')">
-      <img src="tab2.png" class="element desktop-element tab2" alt="Project 2 tab">
+      <img src="tab2.png" class="element desktop-element tab2">
     </a>
 
     <a href="project3.html" onclick="folder1(event, 'project3.html')">
-      <img src="tab3.png" class="element desktop-element tab3" alt="Project 3 tab">
+      <img src="tab3.png" class="element desktop-element tab3">
     </a>
 
     <a href="project4.html" onclick="folder1(event, 'project4.html')">
-      <img src="tab4.png" class="element desktop-element tab4" alt="Project 4 tab">
+      <img src="tab4.png" class="element desktop-element tab4">
     </a>
 
-    <!-- island elements -->
+    <!-- world elements -->
     <a href="project1.html" onclick="teleport(event, 'project1.html')">
-      <img src="house.png" class="element desktop-element house" alt="MailTalk project">
+      <img src="house.png" class="element desktop-element house">
     </a>
 
     <a href="preisland.html" onclick="teleport(event, 'preisland.html')">
-      <img src="island.png" class="element desktop-element island" alt="Desert to City project">
+      <img src="island.png" class="element desktop-element island">
     </a>
 
     <a href="project3.html" onclick="teleport(event, 'project3.html')">
-      <img src="building.png" class="element desktop-element building" alt="Lost Cat project">
+      <img src="building.png" class="element desktop-element building">
     </a>
 
     <a href="project4.html" onclick="teleport(event, 'project4.html')">
-      <img src="desk.png" class="element desktop-element desk" alt="Procrastination project">
+      <img src="desk.png" class="element desktop-element desk">
     </a>
 
   </div>

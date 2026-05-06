@@ -1,4 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+/* DM Serif Display font */
+
+
+/* desktop/laptop css */
 
 * {
   box-sizing: border-box;
@@ -14,7 +18,6 @@ html, body {
 
 body {
   background-color: #fdf0e0;
-
   display: flex;
   justify-content: center;
   align-items: center;
@@ -22,10 +25,8 @@ body {
 
 .scene {
   position: relative;
-
-  width: min(100vw, calc(100vh * 16 / 9));
+  width: min(100vw, calc(100vh * 16 / 9)); /* needed desktop vers to be within 16:9 */
   aspect-ratio: 16 / 9;
-
   overflow: hidden;
 }
 
@@ -39,7 +40,6 @@ body {
   position: absolute;
   top: 25%;
   left: 7%;
-  z-index: 10;
   color: #2b2723;
 }
 
@@ -51,6 +51,7 @@ body {
   font-weight: normal;
 }
 
+/* about page text css */
 .aboutme {
   margin: 0;
   font-family: "DM Serif Display", serif;
@@ -67,6 +68,7 @@ body {
   font-weight: normal;
 }
 
+/* project one text css */
 .projectone {
   font-size: 5vw;
   font-family: "DM Serif Display", serif;
@@ -81,6 +83,7 @@ body {
   margin: 0;
 }
 
+/* project two text css */
 .projecttwo {
   margin: 0;
   font-family: "DM Serif Display", serif;
@@ -96,6 +99,7 @@ body {
   font-weight: normal;
 }
 
+/* project three text css */
 .projectthree {
   margin: 0;
   font-family: "DM Serif Display", serif;
@@ -111,6 +115,7 @@ body {
   font-weight: normal;
 }
 
+/* project four text css */
 .projectfour {
   margin: 0;
   font-family: "DM Serif Display", serif;
@@ -126,23 +131,25 @@ body {
   font-weight: normal;
 }
 
+/* description text css for all webpages */
 .description {
   margin: 24px 0 0;
   max-width: 30vw;
-
   font-family: "Urbanist", sans-serif;
   font-size: 1.25vw;
   line-height: 1.35;
   color: #2b2723;
 }
 
-.description-box {
+/* project2 - in order for envelope interaction to work, 
+desc and envelope needed to be in the same container */
+.description-box { 
   position: relative;
   width: 30vw;
   margin-top: 24px;
 }
 
-.description-box .description {
+.description-box .description { 
   margin-top: 0;
   max-width: 100%;
 }
@@ -167,6 +174,7 @@ body {
   margin-top: 24px;
 }
 
+/* about button css */
 .about-btn {
   width: 30%;
   margin-top: 30px;
@@ -179,21 +187,20 @@ body {
           drop-shadow(0 0 6px #b96651);
 }
 
+/* photo of me in about page css */
 .me {
   position: absolute;
   top: 23%;
   right: 7%;
   width: 38%;
-  z-index: 20;
-
   border-radius: 22px;
   border: 2px solid #2b2723;
-
   filter: drop-shadow(0 12px 25px rgba(0, 0, 0, 0.18))
           drop-shadow(0 0 9px rgba(255, 255, 255, 0.772))
           drop-shadow(0 0 8px #ed9d48);
 }
 
+/* back button css */
 .back-btn {
   position: absolute;
   top: 15%;
@@ -209,9 +216,9 @@ body {
           drop-shadow(0 0 5px #b96651);
 }
 
+/* world elements css */
 .element {
   position: absolute;
-  z-index: 5;
   cursor: pointer;
   transition: filter 0.25s ease;
 }
@@ -221,6 +228,7 @@ body {
           drop-shadow(0 0 8px #feac54);
 }
 
+/* folder tabs css */
 .tab1 {
   top: 3.25%;
   left: 32.35%;
@@ -265,6 +273,7 @@ body {
           drop-shadow(0 0 6px #7aadcd);
 }
 
+/* positioning - world elements */
 .house {
   top: 45%;
   left: 57.8%;
@@ -289,6 +298,7 @@ body {
   width: 15.9%;
 }
 
+/* view project button css */
 .view-btn {
   width: 30%;
   margin-top: 30px;
@@ -301,6 +311,7 @@ body {
           drop-shadow(0 0 6px #b96651);
 }
 
+/* project 2 (preisland) css */
 .loading-box {
   position: absolute;
   top: 50%;
@@ -342,6 +353,7 @@ body {
           drop-shadow(0 0 8px #b96651);
 }
 
+/* carousel css */
 .slideshow-container {
   position: absolute;
   top: 33%;
@@ -424,6 +436,7 @@ body {
   to {opacity: 1}
 }
 
+/* cat css */
 .cat {
   position: absolute;
   bottom: 1%;
@@ -440,11 +453,12 @@ body {
           drop-shadow(0 0 4px #ed9d48);
 }
 
+/* to make sure the mobile buttons don't show on desktop */
 .mobile-project-buttons {
   display: none;
 }
 
-/* MOBILE VERSION */
+/* mobile version */
 @media (max-width: 768px) {
 
   html, body {
@@ -473,7 +487,8 @@ body {
     content: url("mobile-bg.png");
   }
 
-  .desktop-element {
+  /* to make sure the desktop buttons don't show on mobile */
+  .desktop-element { 
     display: none;
   }
 
@@ -497,6 +512,7 @@ body {
     margin-top: 22px;
   }
 
+  /* mobile buttons + adjustments */
   .about-btn {
     width: 120px;
     margin-top: 20px;
@@ -600,6 +616,7 @@ body {
             drop-shadow(0 0 6px #b96651);
   }
 
+  /* text size adjustments for mobile */
   .projectone {
     font-size: 60px;
   }
